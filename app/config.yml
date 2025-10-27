@@ -1,0 +1,21 @@
+---
+development:
+    flask:
+        environment: 
+            debug: True
+            max_content_length: 1048576 # 1MB
+        runtime:
+            host: 0.0.0.0
+            port: 5000
+    app:
+        log_level: "debug"
+production:
+    flask:
+        environment: 
+            debug: False
+            max_content_length: 1048576 # 1MB
+        runtime:
+            host: 0.0.0.0
+            port: 443
+    app:
+        log_level: "info"

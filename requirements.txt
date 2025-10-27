@@ -1,0 +1,7 @@
+pyyaml
+Flask
+deepmerge
+Pillow
+numpy
+Flask-Limiter
+gunicorn

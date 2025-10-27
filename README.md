@@ -1,4 +1,4 @@
-# Book-Fold Art Instruction Creater
+# Book-Fold Art Instruction Creator
 
 Generate book fold measurements from a cover image. The application trims and slices an uploaded image, then calculates the top and bottom fold depths (in centimetres) for each slice so you can create clean folded-book art.
 
